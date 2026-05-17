@@ -1,0 +1,7 @@
+.env
+.requirment
+plan
+.venv/
+__pycache__/
+.idea/
+*.csv
